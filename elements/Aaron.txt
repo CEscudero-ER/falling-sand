@@ -1,0 +1,9 @@
+by: Aaron
+
+## sulfur
+color: yellow, #f4d44d
+moves: falls
+weight: 2
+becomes fire when touching fire (10%)
+turns wood into fire (1%)
+turns plant into fire (1%)
