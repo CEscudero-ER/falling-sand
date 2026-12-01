@@ -1,0 +1,14 @@
+By: Evie Gonzalez
+
+## paint
+color: pink
+moves: stays
+becomes fire when touching fire (50%)
+becomes smoke when touching lava (50%)
+turns moss into paint (50%)
+turns water into paint (50%)
+becomes oil when touching oil (100%)
+turns sand into paint (30%)
+turns stone into paint (10%)
+becomes mercury when touching mercury (100%)
+turns ice into paint (10%)
